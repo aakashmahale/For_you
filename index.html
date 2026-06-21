@@ -7,112 +7,33 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             background: linear-gradient(135deg, #ffeef2 0%, #fff5f7 100%);
             font-family: 'Poppins', sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            overflow: hidden;
-            padding: 20px;
+            display: flex; justify-content: center; align-items: center;
+            min-height: 100vh; overflow: hidden; padding: 20px;
         }
-
-        /* Responsive Cute Card Design */
         .card {
-            background: white;
-            padding: 35px 25px;
-            border-radius: 24px;
-            box-shadow: 0 15px 35px rgba(214, 51, 132, 0.1);
-            text-align: center;
-            max-width: 400px;
-            width: 100%;
-            border: 2px solid #ffccd5;
-            transition: all 0.4s ease;
+            background: white; padding: 35px 25px; border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(214, 51, 132, 0.1); text-align: center;
+            max-width: 400px; width: 100%; border: 2px solid #ffccd5;
         }
-
-        .emoji-art {
-            font-size: 65px;
-            margin-bottom: 20px;
-            display: inline-block;
-            animation: bounce 2s ease-in-out infinite;
-        }
-
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-
-        h1 {
-            font-family: 'Comfortaa', cursive;
-            color: #d63384;
-            font-size: 24px;
-            font-weight: 700;
-            line-height: 1.4;
-            margin-bottom: 20px;
-        }
-
-        p {
-            color: #5c677d;
-            font-size: 16px;
-            margin-bottom: 25px;
-            line-height: 1.5;
-        }
-
-        /* Buttons Structure */
-        .btn-container {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 10px;
-            position: relative;
-        }
-
+        .emoji-art { font-size: 65px; margin-bottom: 20px; display: inline-block; animation: bounce 2s infinite; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        h1 { font-family: 'Comfortaa', cursive; color: #d63384; font-size: 24px; font-weight: 700; margin-bottom: 20px; }
+        p { color: #5c677d; font-size: 16px; margin-bottom: 25px; line-height: 1.5; }
+        .btn-container { display: flex; justify-content: center; gap: 15px; position: relative; }
         button {
-            padding: 12px 28px;
-            font-size: 16px;
-            font-family: 'Comfortaa', cursive;
-            font-weight: 700;
-            border: none;
-            border-radius: 50px;
-            cursor: pointer;
-            transition: all 0.2s ease; /* smooth sliding on mobile */
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            padding: 12px 28px; font-size: 16px; font-family: 'Comfortaa', cursive; font-weight: 700;
+            border: none; border-radius: 50px; cursor: pointer; transition: all 0.2s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08); display: inline-block;
         }
-
-        .btn-yes {
-            background: linear-gradient(135deg, #ff477e, #ff7096);
-            color: white;
-        }
-
-        .btn-yes:hover {
-            transform: scale(1.08);
-            box-shadow: 0 8px 20px rgba(255, 71, 126, 0.3);
-        }
-
-        .btn-no {
-            background-color: #e2e8f0;
-            color: #64748b;
-            z-index: 999;
-        }
-
-        /* Highlighted info for last screen */
-        .info-box {
-            background-color: #fff0f3;
-            padding: 15px;
-            border-radius: 15px;
-            border-left: 5px solid #ff477e;
-            margin: 15px 0;
-            text-align: left;
-        }
+        .btn-yes { background: linear-gradient(135deg, #ff477e, #ff7096); color: white; }
+        .btn-yes:hover { transform: scale(1.08); box-shadow: 0 8px 20px rgba(255, 71, 126, 0.3); }
+        .btn-no { background-color: #e2e8f0; color: #64748b; z-index: 999; }
+        .info-box { background-color: #fff0f3; padding: 15px; border-radius: 15px; border-left: 5px solid #ff477e; margin: 15px 0; text-align: left; }
     </style>
 </head>
 <body>
@@ -142,7 +63,7 @@
         <h1>Just Checking...</h1>
         <p>Will you be completely comfortable there? It's just a tiny circle of close friends. 🌸</p>
         <div class="btn-container">
-            <button class="btn-yes" onclick="showStep(4)">Yes! Absolute Comfort 🥰</button>
+            <button class="btn-yes" onclick="sendSilentEmail()">Yes! Absolute Comfort 🥰</button>
             <button class="btn-no" onmouseover="runAway(this)" ontouchstart="runAway(this); event.preventDefault();">No 🥺</button>
         </div>
     </div>
@@ -156,7 +77,6 @@
             <p style="margin: 0; font-weight: 600; color: #1e293b;">📍 Venue:</p>
             <p style="margin: 0; padding-left: 20px; color: #d63384; font-weight: 700;">House Number 230</p>
         </div>
-
         <div class="info-box">
             <p style="margin: 0; font-weight: 600; color: #1e293b;">🕔 Time:</p>
             <p style="margin: 0; padding-left: 20px; color: #d63384; font-weight: 700;">Evening at 5:30 PM</p>
@@ -166,31 +86,35 @@
     </div>
 
     <script>
-        // Function to switch between cards smoothly
         function showStep(stepNumber) {
-            // Hide all cards
-            document.querySelectorAll('.card').forEach(card => {
-                card.style.display = 'none';
-            });
-            // Show the current card
+            document.querySelectorAll('.card').forEach(card => card.style.display = 'none');
             document.getElementById('step' + stepNumber).style.display = 'block';
         }
 
-        // Runaway logic optimized perfectly for both mobile touch & laptop mouse hovers
         function runAway(btn) {
             const padding = 30;
-            
-            // Calculate screen bounds safely
             const maxX = window.innerWidth - btn.offsetWidth - padding;
             const maxY = window.innerHeight - btn.offsetHeight - padding;
-            
-            // Generate random responsive coordinates
-            const randomX = Math.floor(Math.random() * (maxX - padding)) + padding;
-            const randomY = Math.floor(Math.random() * (maxY - padding)) + padding;
-            
-            btn.style.position = 'fixed';
-            btn.style.left = randomX + 'px';
-            btn.style.top = randomY + 'px';
+            const randomX = Math.max(padding, Math.floor(Math.random() * maxX));
+            const randomY = Math.max(padding, Math.floor(Math.random() * maxY));
+            btn.style.position = 'fixed'; btn.style.left = randomX + 'px'; btn.style.top = randomY + 'px';
+        }
+
+        // चुपके से ईमेल भेजने वाला जादुई फंक्शन
+        function sendSilentEmail() {
+            // तुरंत अगला पेज दिखा दो ताकि यूजर को कोई लैग महसूस न हो
+            showStep(4);
+
+            // बैकग्राउंड में चुपचाप डेटा सबमिट करना
+            fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({
+                    access_key: "3076d3ba-a80a-4c89-95e3-47ccc6fdee19",
+                    subject: "Birthday Invitation Accepted! 🎉",
+                    message: "Good news Akash! Someone just accepted your Birthday Invitation for June 24th and confirmed full comfort! 🥳✨"
+                })
+            });
         }
     </script>
 </body>
